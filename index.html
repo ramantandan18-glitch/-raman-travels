@@ -56,6 +56,34 @@
     @media(max-width:800px){.links{display:none}.hero-grid,.contact-grid,.tour{grid-template-columns:1fr}.hero{padding:62px 0}.hero-card{min-height:210px}.car-art{font-size:90px}.grid,.fleet{grid-template-columns:repeat(2,1fr)}section{padding:55px 0}}
     @media(max-width:440px){.grid,.fleet{grid-template-columns:1fr}.nav .btn{padding:10px 12px;font-size:11px}.tour{padding:22px}}
   </style>
+.vehicle-card {
+  background: #181818;
+  border: 1px solid #66502a;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.vehicle-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+.vehicle-info {
+  padding: 18px;
+}
+.vehicle-info span {
+  color: #d6ad52;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+.vehicle-info h3 {
+  color: #ffffff;
+  margin: 8px 0;
+}
+.vehicle-info p {
+  color: #b8b5ad;
+  font-size: 13px;
+}
 </head>
 <body>
 <header class="top"><div class="wrap nav">
@@ -81,8 +109,50 @@
     <article class="card"><div class="icon">✧</div><h3>Tour Packages</h3><p>Family outings, sightseeing and customised travel plans for your next getaway.</p></article>
   </div>
 </div></section>
-<section id="fleet"><div class="wrap"><div class="section-head"><div class="kicker">Choose your comfort</div><h2>Our Fleet</h2><p class="sub">Vehicle options for different travel needs.</p></div>
-  <div class="grid fleet">
+<section id="fleet"><div class="wrap"><div class="section-head"><div class="kicker">Choose your comfort</div><h2>Our Fleet</h2><p class="sub">Vehicle options for different travel needs.</p></div> 
+<section id="fleet">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">CHOOSE YOUR COMFORT</div>
+      <h2>Our Premium Fleet</h2>
+      <p>Choose the perfect car for your journey.</p>
+    </div>
+    <div class="grid fleet-grid">
+      <article class="vehicle-card">
+        <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=900" alt="Swift Dzire">
+        <div class="vehicle-info">
+          <span>SEDAN</span>
+          <h3>Swift Dzire</h3>
+          <p>Comfortable city rides and family travel.</p>
+        </div>
+      </article>
+      <article class="vehicle-card">
+        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=900" alt="Maruti Ertiga">
+        <div class="vehicle-info">
+          <span>FAMILY</span>
+          <h3>Maruti Ertiga</h3>
+          <p>Spacious travel for families and groups.</p>
+        </div>
+      </article>
+      <article class="vehicle-card">
+        <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=900" alt="Innova Crysta">
+        <div class="vehicle-info">
+          <span>PREMIUM</span>
+          <h3>Innova Crysta</h3>
+          <p>Luxury comfort for long-distance journeys.</p>
+        </div>
+      </article>
+      <article class="vehicle-card">
+        <img src="https://images.unsplash.com/photo-1519583272095-6433daf26bfa?w=900" alt="Scorpio">
+        <div class="vehicle-info">
+          <span>SUV</span>
+          <h3>Scorpio</h3>
+          <p>Powerful SUV for your travel plans.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>  
     <article class="card vehicle"><div class="vehicle-art">🚗</div><div class="vehicle-info"><div class="tag">Sedan</div><h3>Swift Dzire</h3><p>Comfortable choice for city rides and small families.</p></div></article>
     <article class="card vehicle"><div class="vehicle-art">🚙</div><div class="vehicle-info"><div class="tag">Family</div><h3>Maruti Ertiga</h3><p>Spacious travel for families and group journeys.</p></div></article>
     <article class="card vehicle"><div class="vehicle-art">🚘</div><div class="vehicle-info"><div class="tag">Premium</div><h3>Innova Crysta</h3><p>Extra comfort for longer journeys and outstation trips.</p></div></article>
