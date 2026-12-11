@@ -4,251 +4,244 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Raman Travels | Taxi, Tour & Travels Bilaspur</title>
-<meta name="description" content="Raman Travels Bilaspur - 24x7 Taxi, Tour and Travels service. Local, Outstation, Airport and Tour Packages.">
+<title>Raman Travels | Bilaspur</title>
+<meta name="description" content="Raman Travels Bilaspur - 24x7 Taxi, Tour and Travels service.">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:Arial,sans-serif;background:#090909;color:#fff;line-height:1.6}
-:root{--gold:#d6ad55;--dark:#101010}
-a{text-decoration:none;color:inherit}
-header{background:#080808;border-bottom:1px solid #55431f;padding:15px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:99}
-.logo{font-size:25px;font-weight:bold;color:var(--gold)}
-.logo span{display:block;font-size:11px;letter-spacing:4px;color:white}
-nav{display:flex;gap:22px;align-items:center}
-nav a{font-size:14px}
+:root{--gold:#d6ad55}
+header{background:#050505;padding:15px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #59451f;position:sticky;top:0;z-index:10}
+.logo{font-size:23px;color:var(--gold);font-weight:bold}
+.logo small{display:block;font-size:10px;color:white;letter-spacing:3px}
+nav{display:flex;gap:17px}
+nav a{color:white;text-decoration:none;font-size:14px}
 nav a:hover{color:var(--gold)}
-.btn{display:inline-block;background:var(--gold);color:#111;padding:12px 22px;border-radius:6px;font-weight:bold;border:0;cursor:pointer}
+.btn{display:inline-block;background:var(--gold);color:#111;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
 .btn:hover{background:#f2d28b}
-.hero{min-height:570px;display:flex;align-items:center;padding:70px 8%;background:linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.48)),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=85') center/cover}
-.hero-content{max-width:650px}
-.tag{color:var(--gold);letter-spacing:3px;font-weight:bold}
-.hero h1{font-size:52px;line-height:1.15;margin:15px 0}
+.hero{min-height:480px;padding:75px 8%;display:flex;align-items:center;background:linear-gradient(90deg,#000e,#0006),url('IMG_0729f3d8-3250-4b34-92d5-784a208ef98f.jpg') center/cover}
+.hero-content{max-width:600px}
+.hero small{color:var(--gold);letter-spacing:3px;font-weight:bold}
+.hero h1{font-size:48px;line-height:1.2;margin:12px 0}
 .hero h1 span{color:var(--gold)}
-.hero p{color:#ddd;margin-bottom:25px;font-size:17px}
-section{padding:70px 7%}
-.section-title{text-align:center;margin-bottom:38px}
-.section-title small{color:var(--gold);letter-spacing:3px}
-.section-title h2{font-size:34px;margin-top:7px}
-.section-title p{color:#aaa;margin-top:8px}
-.services{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.service{background:#151515;border:1px solid #44371f;padding:28px 18px;text-align:center;border-radius:12px}
-.service .symbol{font-size:38px}
-.service h3{color:var(--gold);margin:12px 0}
+.hero p{color:#eee;margin-bottom:24px}
+section{padding:65px 7%}
+.heading{text-align:center;margin-bottom:35px}
+.heading small{color:var(--gold);letter-spacing:3px}
+.heading h2{font-size:32px;margin:8px 0}
+.heading p{color:#aaa}
+.services,.cars{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.service{background:#171717;border:1px solid #554321;border-radius:12px;padding:25px 15px;text-align:center}
+.service .emoji{font-size:35px}
+.service h3{color:var(--gold);margin:10px 0}
 .service p{font-size:14px;color:#bbb}
-.fleet{background:#0d0d0d}
-.cars{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.car-card{background:#171717;border:1px solid #4a3b20;border-radius:12px;overflow:hidden}
-.car-card img{width:100%;height:190px;object-fit:cover;display:block}
-.car-info{padding:18px}
+.fleet{background:#101010}
+.car{background:#171717;border:1px solid #554321;border-radius:12px;overflow:hidden}
+.car img{width:100%;height:205px;object-fit:contain;background:#eee;display:block}
+.car-info{padding:17px}
 .car-info h3{color:var(--gold);font-size:21px}
-.car-info p{color:#bbb;font-size:13px;margin:7px 0 14px}
-.car-info .btn{width:100%;text-align:center}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.about-grid img{width:100%;border-radius:12px;border:1px solid #5b4825}
-.about-grid h2{font-size:34px;margin:10px 0;color:var(--gold)}
-.about-grid p{color:#ccc;margin-bottom:15px}
-.points{color:#ddd;line-height:2}
-.booking{background:linear-gradient(120deg,#17130b,#090909);border-top:1px solid #4d3c1d;border-bottom:1px solid #4d3c1d}
-.booking-wrap{max-width:750px;margin:auto;background:#151515;padding:30px;border:1px solid #514020;border-radius:12px}
-.booking-wrap h2{text-align:center;color:var(--gold);margin-bottom:20px}
-form{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-input,select,textarea{width:100%;padding:13px;background:#090909;color:white;border:1px solid #554523;border-radius:6px;font-size:15px}
-textarea{grid-column:1/-1;min-height:90px}
-form button{grid-column:1/-1;font-size:16px}
-.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.contact-box{background:#151515;padding:25px;text-align:center;border-radius:10px;border:1px solid #44371f}
+.car-info p{color:#bbb;font-size:14px;margin:6px 0}
+.car-info .btn{width:100%;text-align:center;margin-top:12px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.about img{width:100%;border-radius:12px;border:1px solid #554321}
+.about h2{font-size:32px;color:var(--gold);margin-bottom:12px}
+.about p{color:#ccc;margin-bottom:12px}
+.booking{background:#15120c}
+.booking-box{max-width:720px;margin:auto;padding:25px;background:#090909;border:1px solid #594622;border-radius:12px}
+.booking-box h2{text-align:center;color:var(--gold);margin-bottom:20px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+input,select,textarea{width:100%;padding:13px;background:#171717;border:1px solid #554321;color:white;border-radius:6px;font-size:15px}
+textarea{grid-column:1/-1}
+form button{grid-column:1/-1;font-size:15px}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.contact-box{background:#171717;padding:22px;text-align:center;border:1px solid #554321;border-radius:10px}
 .contact-box h3{color:var(--gold);margin-bottom:8px}
-.contact-box p{color:#ccc}
-footer{text-align:center;padding:30px 15px;background:#050505;border-top:1px solid #47391f;color:#aaa}
+.contact-box p{color:#ccc;overflow-wrap:anywhere}
+footer{text-align:center;background:#050505;padding:30px 15px;color:#aaa;border-top:1px solid #554321}
 footer strong{color:var(--gold)}
-.float{position:fixed;bottom:20px;right:18px;z-index:100;display:flex;flex-direction:column;gap:10px}
-.float a{padding:12px 16px;border-radius:30px;font-weight:bold;text-align:center;box-shadow:0 3px 12px #000}
-.whatsapp{background:#20c765;color:#fff}
+.float{position:fixed;right:12px;bottom:15px;display:flex;flex-direction:column;gap:10px;z-index:20}
+.float a{padding:12px 16px;border-radius:30px;text-decoration:none;font-weight:bold}
+.wa{background:#20c765;color:white}
 .call{background:var(--gold);color:#111}
 @media(max-width:850px){
-nav{gap:10px}nav a{font-size:12px}
 .services,.cars{grid-template-columns:repeat(2,1fr)}
-.hero h1{font-size:40px}
 }
 @media(max-width:550px){
-header{padding:12px 4%;flex-wrap:wrap;gap:10px}
-.logo{font-size:21px}
+header{flex-wrap:wrap;gap:12px}
 nav{width:100%;justify-content:space-between;gap:5px}
 nav a{font-size:11px}
-.hero{min-height:480px;padding:55px 6%}
+.hero{min-height:400px;padding:55px 6%}
 .hero h1{font-size:36px}
-section{padding:50px 5%}
-.section-title h2{font-size:28px}
-.services,.cars{grid-template-columns:1fr}
-.about-grid{grid-template-columns:1fr}
-.contact-grid{grid-template-columns:1fr}
+section{padding:48px 5%}
+.services,.cars,.contact,.about{grid-template-columns:1fr}
 form{grid-template-columns:1fr}
 textarea,form button{grid-column:1}
-.booking-wrap{padding:20px}
+.booking-box{padding:17px}
 }
 </style>
 </head>
 <body>
 
 <header>
-  <a class="logo" href="#">RAMAN TRAVELS<span>BILASPUR • CHHATTISGARH</span></a>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#services">Services</a>
-    <a href="#cars">Our Cars</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<div class="logo">RAMAN TRAVELS<small>BILASPUR CHHATTISGARH</small></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#cars">Cars</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 
 <div class="hero" id="home">
-  <div class="hero-content">
-    <div class="tag">WELCOME TO RAMAN TRAVELS</div>
-    <h1>Your Journey,<br><span>Our Responsibility.</span></h1>
-    <p>Bilaspur की भरोसेमंद Taxi, Tour & Travels Service. आपकी हर यात्रा को आरामदायक और यादगार बनाने के लिए हम तैयार हैं।</p>
-    <a class="btn" href="#booking">BOOK YOUR RIDE</a>
-    <a class="btn" href="tel:8236012296" style="margin-left:8px">CALL NOW</a>
-  </div>
+<div class="hero-content">
+<small>WELCOME TO RAMAN TRAVELS</small>
+<h1>Your Journey,<br><span>Our Responsibility.</span></h1>
+<p>Bilaspur की भरोसेमंद Taxi, Tour & Travels Service. Local, Outstation, Airport और Tour Packages के लिए संपर्क करें।</p>
+<a class="btn" href="#booking">BOOK YOUR RIDE</a>
+<a class="btn" href="tel:8236012296">CALL NOW</a>
+</div>
 </div>
 
 <section id="services">
-  <div class="section-title">
-    <small>WHAT WE OFFER</small>
-    <h2>Our Services</h2>
-    <p>आपकी जरूरत के अनुसार हर तरह की यात्रा सुविधा</p>
-  </div>
-  <div class="services">
-    <div class="service"><div class="symbol">🚕</div><h3>Local Taxi</h3><p>Bilaspur और आसपास के लिए टैक्सी सेवा।</p></div>
-    <div class="service"><div class="symbol">🛣️</div><h3>Outstation</h3><p>दूसरे शहरों के लिए आरामदायक यात्रा।</p></div>
-    <div class="service"><div class="symbol">✈️</div><h3>Airport Taxi</h3><p>Airport Pickup और Drop की सुविधा।</p></div>
-    <div class="service"><div class="symbol">🏞️</div><h3>Tour Packages</h3><p>Family Trip और घूमने के लिए विशेष पैकेज।</p></div>
-  </div>
+<div class="heading">
+<small>WHAT WE OFFER</small>
+<h2>Our Services</h2>
+<p>आपकी यात्रा, हमारी जिम्मेदारी</p>
+</div>
+<div class="services">
+<div class="service"><div class="emoji">🚕</div><h3>Local Taxi</h3><p>Bilaspur City Taxi Service</p></div>
+<div class="service"><div class="emoji">🛣️</div><h3>Outstation</h3><p>All India Travel Service</p></div>
+<div class="service"><div class="emoji">✈️</div><h3>Airport Taxi</h3><p>Airport Pickup & Drop</p></div>
+<div class="service"><div class="emoji">🏞️</div><h3>Tour Packages</h3><p>Family & Holiday Trips</p></div>
+</div>
 </section>
 
 <section class="fleet" id="cars">
-  <div class="section-title">
-    <small>OUR FLEET</small>
-    <h2>Choose Your Car</h2>
-    <p>अपनी यात्रा के लिए पसंदीदा गाड़ी चुनें</p>
-  </div>
-  <div class="cars">
-    <div class="car-card">
-      <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=85" alt="Sedan car">
-      <div class="car-info"><h3>Swift Dzire</h3><p>Comfortable Sedan • 4+1 Seater</p><a class="btn" href="https://wa.me/918236012296?text=Swift%20Dzire%20booking%20ke%20liye%20jaankari%20chahiye">Price पूछें</a></div>
-    </div>
-    <div class="car-card">
-      <img src="https://images.unsplash.com/photo-1603386329225-868f9b1ee6e9?auto=format&fit=crop&w=900&q=85" alt="Family MPV car">
-      <div class="car-info"><h3>Maruti Ertiga</h3><p>Family Car • 6+1 Seater</p><a class="btn" href="https://wa.me/918236012296?text=Ertiga%20booking%20ke%20liye%20jaankari%20chahiye">Price पूछें</a></div>
-    </div>
-    <div class="car-card">
-      <img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=900&q=85" alt="Premium SUV car">
-      <div class="car-info"><h3>Innova Crysta</h3><p>Premium Comfort • 7+1 Seater</p><a class="btn" href="https://wa.me/918236012296?text=Innova%20Crysta%20booking%20ke%20liye%20jaankari%20chahiye">Price पूछें</a></div>
-    </div>
-    <div class="car-card">
-      <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=85" alt="SUV vehicle">
-      <div class="car-info"><h3>Mahindra Scorpio</h3><p>Powerful SUV • Seating as per vehicle</p><a class="btn" href="https://wa.me/918236012296?text=Scorpio%20booking%20ke%20liye%20jaankari%20chahiye">Price पूछें</a></div>
-    </div>
-  </div>
-  <p style="text-align:center;color:#aaa;font-size:12px;margin-top:18px">नोट: गाड़ियों की तस्वीरें उदाहरण के लिए हैं। उपलब्ध मॉडल और किराया बुकिंग के समय कन्फर्म करें।</p>
+<div class="heading">
+<small>OUR FLEET</small>
+<h2>Our Cars</h2>
+<p>Choose Your Favourite Car</p>
+</div>
+
+<div class="cars">
+
+<div class="car">
+<img src="IMG_0729f3d8-3250-4b34-92d5-784a208ef98f.jpg" alt="Swift Dzire">
+<div class="car-info">
+<h3>Swift Dzire</h3>
+<p>Comfortable Sedan • 4+1 Seater</p>
+<a class="btn" href="https://wa.me/918236012296?text=Swift%20Dzire%20ka%20kiraya%20bataye">Price पूछें</a>
+</div>
+</div>
+
+<div class="car">
+<img src="IMG_6f2bc610-2a13-4d84-b404-beb619ad90c8.jpg" alt="Maruti Ertiga">
+<div class="car-info">
+<h3>Maruti Ertiga</h3>
+<p>Family Car • 6+1 Seater</p>
+<a class="btn" href="https://wa.me/918236012296?text=Ertiga%20ka%20kiraya%20bataye">Price पूछें</a>
+</div>
+</div>
+
+<div class="car">
+<img src="innova-crysta-ZK-3.webp" alt="Toyota Innova Crysta">
+<div class="car-info">
+<h3>Innova Crysta</h3>
+<p>Premium Comfort • 7+1 Seater</p>
+<a class="btn" href="https://wa.me/918236012296?text=Innova%20Crysta%20ka%20kiraya%20bataye">Price पूछें</a>
+</div>
+</div>
+
+<div class="car">
+<img src="IMG_6adb6908-117d-4d4c-8ac5-fce681b6d254.jpg" alt="Mahindra Scorpio">
+<div class="car-info">
+<h3>Mahindra Scorpio</h3>
+<p>Powerful SUV • Seating as per vehicle</p>
+<a class="btn" href="https://wa.me/918236012296?text=Scorpio%20ka%20kiraya%20bataye">Price पूछें</a>
+</div>
+</div>
+
+</div>
 </section>
 
 <section id="about">
-  <div class="about-grid">
-    <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1100&q=85" alt="Comfortable road travel">
-    <div>
-      <small class="tag">ABOUT RAMAN TRAVELS</small>
-      <h2>Travel With Comfort & Trust</h2>
-      <p>Raman Travels Bilaspur में आपका स्वागत है। हमारा उद्देश्य है आपको सुरक्षित, आरामदायक और भरोसेमंद यात्रा सेवा देना।</p>
-      <div class="points">
-        ✓ Local & Outstation Taxi<br>
-        ✓ Airport Pickup & Drop<br>
-        ✓ Family Tour Packages<br>
-        ✓ साफ-सुथरी गाड़ियां<br>
-        ✓ 24×7 Booking Support
-      </div>
-      <br>
-      <a class="btn" href="#booking">BOOK NOW</a>
-    </div>
-  </div>
+<div class="about">
+<img src="IMG_0729f3d8-3250-4b34-92d5-784a208ef98f.jpg" alt="Raman Travels car">
+<div>
+<h2>About Raman Travels</h2>
+<p>Raman Travels Bilaspur में आपका स्वागत है। हमारा उद्देश्य सुरक्षित, आरामदायक और भरोसेमंद यात्रा सेवा देना है।</p>
+<p>✓ 24×7 Booking Support</p>
+<p>✓ Local & Outstation Taxi</p>
+<p>✓ Airport Pickup & Drop</p>
+<p>✓ Family Tour Packages</p>
+<p>✓ Comfortable Vehicles</p>
+<a class="btn" href="#booking">BOOK NOW</a>
+</div>
+</div>
 </section>
 
 <section class="booking" id="booking">
-  <div class="section-title">
-    <small>RESERVE YOUR RIDE</small>
-    <h2>Book Your Taxi</h2>
-    <p>अपनी यात्रा की जानकारी भरें और WhatsApp पर भेजें</p>
-  </div>
-  <div class="booking-wrap">
-    <h2>Raman Travels Booking</h2>
-    <form id="bookingForm">
-      <input type="text" id="name" placeholder="आपका नाम" required>
-      <input type="tel" id="phone" placeholder="मोबाइल नंबर" required>
-      <input type="text" id="pickup" placeholder="Pickup Location" required>
-      <input type="text" id="drop" placeholder="Drop Location" required>
-      <input type="date" id="date" required>
-      <select id="car" required>
-        <option value="">गाड़ी चुनें</option>
-        <option>Swift Dzire</option>
-        <option>Ertiga</option>
-        <option>Innova Crysta</option>
-        <option>Scorpio</option>
-        <option>Other</option>
-      </select>
-      <textarea id="message" placeholder="अन्य जानकारी (Optional)"></textarea>
-      <button type="submit" class="btn">SEND BOOKING ON WHATSAPP</button>
-    </form>
-  </div>
+<div class="heading">
+<small>RESERVE YOUR RIDE</small>
+<h2>Book Your Taxi</h2>
+<p>अपनी जानकारी भरकर WhatsApp पर भेजें</p>
+</div>
+<div class="booking-box">
+<h2>Raman Travels Booking</h2>
+<form id="bookingForm">
+<input id="name" placeholder="आपका नाम" required>
+<input id="phone" type="tel" placeholder="मोबाइल नंबर" required>
+<input id="pickup" placeholder="Pickup Location" required>
+<input id="drop" placeholder="Drop Location" required>
+<input id="date" type="date" required>
+<select id="carChoice" required>
+<option value="">गाड़ी चुनें</option>
+<option>Swift Dzire</option>
+<option>Ertiga</option>
+<option>Innova Crysta</option>
+<option>Scorpio</option>
+</select>
+<textarea id="extra" placeholder="अन्य जानकारी (Optional)"></textarea>
+<button class="btn" type="submit">SEND BOOKING ON WHATSAPP</button>
+</form>
+</div>
 </section>
 
 <section id="contact">
-  <div class="section-title">
-    <small>GET IN TOUCH</small>
-    <h2>Contact Us</h2>
-    <p>बुकिंग और जानकारी के लिए संपर्क करें</p>
-  </div>
-  <div class="contact-grid">
-    <div class="contact-box"><h3>📞 Phone / WhatsApp</h3><p>8236012296</p></div>
-    <div class="contact-box"><h3>📍 Address</h3><p>Bilaspur, Chhattisgarh, India</p></div>
-    <div class="contact-box"><h3>✉️ Email</h3><p>ramantandan18@gmail.com</p></div>
-  </div>
-  <p style="text-align:center;margin-top:28px"><a class="btn" href="https://wa.me/918236012296">CHAT ON WHATSAPP</a></p>
+<div class="heading">
+<small>GET IN TOUCH</small>
+<h2>Contact Us</h2>
+</div>
+<div class="contact">
+<div class="contact-box"><h3>Phone / WhatsApp</h3><p>8236012296</p></div>
+<div class="contact-box"><h3>Address</h3><p>Bilaspur, Chhattisgarh, India</p></div>
+<div class="contact-box"><h3>Email</h3><p>ramantandan18@gmail.com</p></div>
+</div>
 </section>
 
 <footer>
-  <strong>RAMAN TRAVELS</strong><br>
-  Taxi • Tour • Travels | Bilaspur, Chhattisgarh<br>
-  24×7 Booking Support<br>
-  <p style="margin-top:12px">© 2026 Raman Travels. All Rights Reserved.</p>
+<strong>RAMAN TRAVELS</strong><br>
+Taxi • Tour • Travels<br>
+Bilaspur, Chhattisgarh | 24×7 Available<br>
+© 2026 Raman Travels. All Rights Reserved.
 </footer>
 
 <div class="float">
-  <a class="whatsapp" href="https://wa.me/918236012296">WhatsApp</a>
-  <a class="call" href="tel:8236012296">Call Now</a>
+<a class="wa" href="https://wa.me/918236012296">WhatsApp</a>
+<a class="call" href="tel:8236012296">Call Now</a>
 </div>
 
 <script>
 document.getElementById("bookingForm").addEventListener("submit",function(e){
-  e.preventDefault();
-  const name=document.getElementById("name").value.trim();
-  const phone=document.getElementById("phone").value.trim();
-  const pickup=document.getElementById("pickup").value.trim();
-  const drop=document.getElementById("drop").value.trim();
-  const date=document.getElementById("date").value;
-  const car=document.getElementById("car").value;
-  const message=document.getElementById("message").value.trim();
-
-  const text=
-  "Hello Raman Travels! Mujhe taxi book karni hai.%0A"+
-  "Name: "+encodeURIComponent(name)+"%0A"+
-  "Phone: "+encodeURIComponent(phone)+"%0A"+
-  "Pickup: "+encodeURIComponent(pickup)+"%0A"+
-  "Drop: "+encodeURIComponent(drop)+"%0A"+
-  "Date: "+encodeURIComponent(date)+"%0A"+
-  "Car: "+encodeURIComponent(car)+"%0A"+
-  "Message: "+encodeURIComponent(message);
-
-  window.open("https://wa.me/918236012296?text="+text,"_blank");
+e.preventDefault();
+const fields=["name","phone","pickup","drop","date","carChoice","extra"];
+const labels=["Name","Phone","Pickup","Drop","Date","Car","Extra information"];
+let message="Hello Raman Travels! Mujhe taxi book karni hai.%0A";
+fields.forEach(function(id,i){
+message+=labels[i]+": "+encodeURIComponent(document.getElementById(id).value)+"%0A";
+});
+window.open("https://wa.me/918236012296?text="+message,"_blank");
 });
 </script>
 
